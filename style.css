@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fbf7f3;
+    color: #66534e;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background:
+        linear-gradient(rgba(255,248,245,0.65), rgba(255,248,245,0.75)),
+        url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=1600')
+        center/cover;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 55px 25px;
+    border: 1px solid rgba(166, 124, 112, 0.5);
+    background: rgba(255, 250, 247, 0.65);
+    animation: appear 1.5s ease;
+}
+
+.small-title,
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 2;
+    color: #a77c72;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 10vw, 95px);
+    font-weight: 400;
+    margin: 25px 0;
+    color: #80635c;
+}
+
+.hero h1 span {
+    color: #bd9185;
+    font-style: italic;
+}
+
+.line {
+    width: 75px;
+    height: 1px;
+    background: #bd9185;
+    margin: 0 auto 25px;
+}
+
+.date {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    letter-spacing: 5px;
+}
+
+.welcome {
+    margin: 25px auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    max-width: 430px;
+}
+
+.button {
+    display: inline-block;
+    border: 1px solid #a77c72;
+    background: #a77c72;
+    color: white;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: transparent;
+    color: #80635c;
+}
+
+section {
+    padding: 90px 20px;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #80635c;
+    margin: 15px 0 25px;
+}
+
+.description {
+    max-width: 570px;
+    margin: 0 auto;
+    line-height: 2;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.flowers {
+    font-size: 55px;
+    color: #bd9185;
+    margin-top: 30px;
+}
+
+.countdown-section {
+    background: #f0e5df;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.countdown div {
+    min-width: 75px;
+}
+
+.countdown span {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    color: #906f65;
+}
+
+.countdown small {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.details {
+    background: #fbf7f3;
+}
+
+.detail-card {
+    max-width: 520px;
+    margin: 25px auto;
+    padding: 30px 20px;
+    background: #fffdfb;
+    border: 1px solid #eadbd4;
+}
+
+.detail-icon {
+    font-size: 30px;
+    color: #b98e82;
+    margin-bottom: 10px;
+}
+
+.detail-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #80635c;
+    margin-bottom: 12px;
+}
+
+.detail-card p {
+    font-size: 13px;
+    line-height: 2;
+    font-weight: 300;
+}
+
+.rsvp {
+    background: #f0e5df;
+}
+
+#rsvpForm {
+    max-width: 400px;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #c9aaa0;
+    background: #fffdfb;
+    color: #66534e;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #906f65;
+}
+
+#rsvpForm .button {
+    width: 100%;
+}
+
+#responseMessage {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 60px 20px;
+    background: #fbf7f3;
+}
+
+.footer-flower {
+    color: #bd9185;
+    font-size: 35px;
+}
+
+footer h2 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.footer-text {
+    margin-top: 15px;
+    color: #a77c72;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-content {
+        padding: 40px 15px;
+    }
+
+    .small-title,
+    .section-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    section {
+        padding: 65px 18px;
+    }
+
+    h2 {
+        font-size: 39px;
+    }
+
+    .countdown {
+        gap: 20px;
+    }
+
+    .countdown span {
+        font-size: 43px;
+    }
+
+    .countdown div {
+        min-width: 65px;
+    }
+}
+
+
